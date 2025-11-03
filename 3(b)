@@ -1,0 +1,15 @@
+from mypackage.pack1 import mathfunctions
+from mypackage.pack2 import areafunctions
+
+print("Demonstrating math and area functions\n")
+
+# Math operations
+print("Addition:", mathfunctions.add(10, 5))
+print("Subtraction:", mathfunctions.subtract(10, 5))
+print("Multiplication:", mathfunctions.multiply(10, 5))
+print("Division:", mathfunctions.divide(10, 5))
+
+# Area calculations
+print("\nArea of Circle (r=7):", areafunctions.area_circle(7))
+print("Area of Rectangle (l=10, w=5):", areafunctions.area_rectangle(10, 5))
+print("Area of Triangle (b=8, h=6):", areafunctions.area_triangle(8, 6))
